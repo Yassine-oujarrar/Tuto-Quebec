@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuto Québec – Tutorat scolaire</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Tuto Québec</h1>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h2>Du soutien scolaire personnalisé pour le primaire et le secondaire</h2>
+      <p>Des tuteurs passionnés pour aider vos enfants à réussir à Québec.</p>
+      <a href="#contact" class="btn">Réserver une séance</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="services" class="section">
+      <h2>Nos Services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Mathématiques</h3>
+          <p>Renforce la compréhension et la confiance à travers des explications claires.</p>
+        </div>
+        <div class="card">
+          <h3>Français</h3>
+          <p>Amélioration en grammaire, lecture et rédaction.</p>
+        </div>
+        <div class="card">
+          <h3>Sciences</h3>
+          <p>Apprentissage par la pratique et préparation aux examens.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tarifs" class="section">
+      <h2>Nos Tarifs</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Individuel</h3>
+          <p>30 $ / heure</p>
+        </div>
+        <div class="card">
+          <h3>En ligne</h3>
+          <p>25 $ / heure</p>
+        </div>
+        <div class="card">
+          <h3>Petits groupes</h3>
+          <p>20 $ / heure / élève</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contactez-nous</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Nom complet" required />
+        <input type="email" id="email" placeholder="Adresse courriel" required />
+        <textarea id="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p id="form-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Tuto Québec – Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
