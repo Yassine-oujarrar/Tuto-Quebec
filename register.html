@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscription Étudiants - Tuto Québec</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="register.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Tuto Québec</h1>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#tarifs">Tarifs</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="register-container">
+    <div class="register-box">
+      <div class="register-header">
+        <h2>Inscription Étudiants</h2>
+        <p>Créez votre compte pour accéder à nos services de tutorat</p>
+      </div>
+      
+      <form id="register-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="full-name">Nom complet</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Entrez votre nom complet" required />
+            <span class="error-message" id="full-name-error"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="student-id">Numéro d'étudiant</label>
+            <input type="text" id="student-id" name="student-id" placeholder="ETU suivi de 3 chiffres" required />
+            <span class="error-message" id="student-id-error"></span>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Adresse courriel</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+            <span class="error-message" id="email-error"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="phone">Numéro de téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(514) 555-1234" required />
+            <span class="error-message" id="phone-error"></span>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="grade">Niveau scolaire</label>
+            <select id="grade" name="grade" required>
+              <option value="">Sélectionnez votre niveau</option>
+              <option value="primaire">Primaire</option>
+              <option value="secondaire-1">Secondaire 1</option>
+              <option value="secondaire-2">Secondaire 2</option>
+              <option value="secondaire-3">Secondaire 3</option>
+              <option value="secondaire-4">Secondaire 4</option>
+              <option value="secondaire-5">Secondaire 5</option>
+            </select>
+            <span class="error-message" id="grade-error"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="school">École</label>
+            <input type="text" id="school" name="school" placeholder="Nom de votre école" required />
+            <span class="error-message" id="school-error"></span>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="password">Mot de passe</label>
+            <input type="password" id="password" name="password" placeholder="Choisissez un mot de passe" required />
+            <span class="error-message" id="password-error"></span>
+            <div class="password-requirements" id="password-requirements">
+              <p>Le mot de passe doit contenir :</p>
+              <ul>
+                <li id="req-length">Au moins 8 caractères</li>
+                <li id="req-uppercase">Une lettre majuscule</li>
+                <li id="req-lowercase">Une lettre minuscule</li>
+                <li id="req-number">Un chiffre</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="confirm-password">Confirmer le mot de passe</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirmez votre mot de passe" required />
+            <span class="error-message" id="confirm-password-error"></span>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="subjects">Matières à améliorer</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" name="subjects" value="math">
+              <span class="checkmark"></span>
+              Mathématiques
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="subjects" value="french">
+              <span class="checkmark"></span>
+              Français
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="subjects" value="science">
+              <span class="checkmark"></span>
+              Sciences
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="subjects" value="english">
+              <span class="checkmark"></span>
+              Anglais
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="subjects" value="history">
+              <span class="checkmark"></span>
+              Histoire
+            </label>
+          </div>
+          <span class="error-message" id="subjects-error"></span>
+        </div>
+        
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="terms" name="terms" required>
+            <span class="checkmark"></span>
+            J'accepte les <a href="#" class="terms-link">conditions d'utilisation</a>
+          </label>
+          <span class="error-message" id="terms-error"></span>
+        </div>
+        
+        <button type="submit" class="btn register-btn">Créer un compte</button>
+        
+        <div class="register-message" id="register-message"></div>
+      </form>
+      
+      <div class="register-footer">
+        <p>Déjà inscrit ? <a href="login.html">Se connecter</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Tuto Québec – Tous droits réservés</p>
+  </footer>
+
+  <script src="register.js"></script>
+</body>
+</html>

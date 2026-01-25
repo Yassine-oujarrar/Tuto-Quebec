@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion Étudiants - Tuto Québec</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Tuto Québec</h1>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#tarifs">Tarifs</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="login-container">
+    <div class="login-box">
+      <div class="login-header">
+        <h2>Connexion Étudiants</h2>
+        <p>Accédez à votre espace personnel pour réserver vos séances de tutorat</p>
+      </div>
+      
+      <form id="login-form">
+        <div class="form-group">
+          <label for="student-id">Numéro d'étudiant</label>
+          <input type="text" id="student-id" name="student-id" placeholder="Entrez votre numéro d'étudiant" required />
+          <span class="error-message" id="student-id-error"></span>
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Mot de passe</label>
+          <input type="password" id="password" name="password" placeholder="Entrez votre mot de passe" required />
+          <span class="error-message" id="password-error"></span>
+        </div>
+        
+        <div class="form-options">
+          <label class="checkbox-label">
+            <input type="checkbox" id="remember-me" name="remember-me">
+            Se souvenir de moi
+          </label>
+          <a href="#" class="forgot-password">Mot de passe oublié ?</a>
+        </div>
+        
+        <button type="submit" class="btn login-btn">Se connecter</button>
+        
+        <div class="login-message" id="login-message"></div>
+      </form>
+      
+      <div class="login-footer">
+        <p>Pas encore inscrit ? <a href="register.html">Créer un compte</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Tuto Québec – Tous droits réservés</p>
+  </footer>
+
+  <script src="login.js"></script>
+</body>
+</html>
